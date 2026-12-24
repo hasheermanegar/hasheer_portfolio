@@ -1,6 +1,6 @@
 # Mohammad Hasheer Manegar · AI & Machine Learning
 
-[View portfolio](https://hasheer-ml.adaptablejasmine64.chatgpt.site/) · [Resume](https://drive.google.com/file/d/138kNWmgBQ-N5ZKfbNCDysgF94xwsVsnG/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/) · [Email](mailto:hasheermanegar@gmail.com)
+[View portfolio](https://hasheermanegar.github.io/hasheer_portfolio/) · [Resume](https://drive.google.com/file/d/138kNWmgBQ-N5ZKfbNCDysgF94xwsVsnG/view?usp=sharing) · [LinkedIn](https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/) · [Email](mailto:hasheermanegar@gmail.com)
 
 I'm Hasheer, an Electronics and Communication Engineering student at REVA University in Bengaluru. I build machine learning systems that interpret radio signals, infrastructure logs and physiological data.
 
@@ -46,7 +46,7 @@ Open the [homepage](http://127.0.0.1:8000/) or [terminal](http://127.0.0.1:8000/
 
 ## Deployment
 
-The repository root is the publish directory. For GitHub Pages, open [Pages settings](https://github.com/hasheermanegar/hasheer_portfolio/settings/pages), choose **Deploy from a branch**, select **main** and **/ (root)**, then save. Once enabled, pushes to `main` publish the updated site.
+[GitHub Pages](https://hasheermanegar.github.io/hasheer_portfolio/) publishes the repository root automatically after each push to `main`. Check [deployment runs](https://github.com/hasheermanegar/hasheer_portfolio/actions) for build status.
 
 For other static hosts, publish the repository root with no build command. Keep the asset directories and filenames intact.
 
