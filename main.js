@@ -1,4 +1,4 @@
-import {web} from "./silk-web.js?v=flight27"
+import {web} from "./silk-web.js?v=blue29"
 
 import {plots} from "./plots.js?v=thread"
 import {portrait} from './portrait.js?v=fold28'

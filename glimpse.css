@@ -357,7 +357,7 @@ html.is-leaving .stage > :not(.tile,.wall),html.is-leaving :is(.silk-pointer,.si
 html.is-leaving .wall{opacity:1!important;mask-image:none!important;pointer-events:none}
 html.is-leaving .tile{z-index:20;pointer-events:none}
 html.is-leaving body,html.is-leaving .stage{background:#000}
-html.is-leaving *{cursor:none!important}
+
 .brand svg,.enter,.theme-key,.typed-code .current span{color:var(--accent)}
 .enter{border-bottom:1px solid currentColor}
 .lab{box-sizing:border-box;padding:clamp(8px,1vw,18px);background:linear-gradient(145deg,#24090fc9,transparent 38%),#09090be8;border:1px solid #50232b;border-radius:15px;color:#fff;container-type:size}

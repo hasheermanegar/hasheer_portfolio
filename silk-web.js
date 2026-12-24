@@ -1,3 +1,4 @@
+import {spiderSVG} from './spider.js?v=blue29'
 export function web(still){silverEdge(document.querySelector("main"),still)}
 function silverEdge(main,still){
  const rail=document.createElement('div')
@@ -48,8 +49,8 @@ function silverEdge(main,still){
  new ResizeObserver(layout).observe(main)
  addEventListener('resize',layout)
  layout()
- const crawler=document.querySelector('.silk-pointer svg').cloneNode(true)
- drop.append(crawler)
+ drop.innerHTML=spiderSVG
+ const crawler=drop.firstElementChild
  const shot=document.createElementNS('http://www.w3.org/2000/svg','svg')
  shot.setAttribute('width','100%')
  shot.setAttribute('height','100%')

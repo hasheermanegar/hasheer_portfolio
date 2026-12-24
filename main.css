@@ -143,7 +143,7 @@ figure canvas{width:100%;height:100%;display:block}
  .hero h1{font-size:min(10.3vw,177px);line-height:.88}
  .hero p{font-size:clamp(16px,1.34vw,22px);max-width: min(99%,550px)}
  .portrait{max-width:100%;height:calc(94svh - var(--bar));min-height:45vw;max-height:955px;overflow:clip;aspect-ratio:auto}
- .portrait figure{position:absolute;width:min(115%,107svh);min-width:100%;top:50%;left:50%;transform:translate(-50%,-48%);mask-image:none}
+ .portrait figure{position:absolute;width:min(88%,80svh);top:50%;left:50%;transform:translate(-50%,-48%);mask-image:none}
  .portrait{mask-image:linear-gradient(black 87%,transparent 100%)}
  .replay{bottom:14%;right:0}
 }
@@ -165,7 +165,7 @@ figure canvas{width:100%;height:100%;display:block}
 .specialties{--size:clamp(42px,4vw,66px);position:relative;display:grid;align-items:center;overflow:clip;height:calc(var(--size) + 5vw + 12px);margin-top:-2svh;isolation:isolate}
 .specialties:before,.tape{position:absolute;width:104%;left:-2%;height:var(--size)}
 .specialties:before{content:'';transform:rotate(2.5deg);background:repeating-linear-gradient(-55deg,#171717 0 9px,#272727 9px 10px);border-block:1px solid #393939}
-.tape{transform:rotate(-1.9deg);background:#e60920;display:flex;align-items:center;box-shadow:0 4px 13px #0009}
+.tape{transform:rotate(-1.9deg);background:linear-gradient(110deg,#093a92,#155bc9 52%,#073584);display:flex;align-items:center;box-shadow:0 4px 13px #0009}
 .track,.track>div,.track span{display:flex;align-items:center;flex:none;white-space:nowrap}
 .track{animation:roll 32s linear infinite}
 .track span{font-size:clamp(15px,1.5vw,25px);font-weight:710;letter-spacing:-.025em;color:white}
