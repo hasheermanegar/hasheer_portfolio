@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hasheer Manegar · Machine Learning Portfolio</title>
 <meta name="description" content="Mohammad Hasheer Manegar’s portfolio of machine learning projects, from drone classification to cardiac signal analysis.">
-<link rel="icon" href="favicon.svg?v=terminal31">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'/%3E">
 <script>if(location.hash.length>1) location.replace('portfolio.html'+location.search+location.hash)</script>
 <style>
 @font-face{font-family:Archivo;src:url(assets/fonts/archivo.ttf);font-weight:100 900;font-display:swap}
 @font-face{font-family:Plex;src:url(assets/fonts/IBMPlexMono-Regular.ttf);font-display:swap}
 *{box-sizing:border-box}
-body{margin:0;background:#070707;color:#faf9f8;font:16px Archivo,Arial,sans-serif;min-height:max(100svh,540px);position:relative;isolation:isolate;display:grid;grid-template-rows:auto 1fr auto}
+html{overflow:auto}body{overflow:clip;contain:paint;margin:0;background:#070707;color:#faf9f8;font:16px Archivo,Arial,sans-serif;min-height:max(100svh,540px);position:relative;isolation:isolate;display:grid;grid-template-rows:auto 1fr auto}
 canvas{position:absolute;width:100%;height:100%;inset:0;z-index:-1;background:radial-gradient(ellipse 80% 32% at 50% 85%,#30060a,transparent)}
 header,footer,nav,.place,.buttons,a{display:flex;align-items:center}
 header,footer{justify-content:space-between;margin:0 5%;padding:clamp(24px,4.4vh,54px) 0}
@@ -38,6 +38,10 @@ h1{font-size:20vw;line-height:.91;margin:24px auto 36px;max-width:5em}
 .buttons{gap:20px}.buttons a{font-size:14px}.enter{padding:15px 19px;gap:12px}
 main{padding-bottom:9svh}
 }
+h1{position:relative}
+#crawler{stroke:none;position:absolute;top:0;left:0;width:clamp(46px,.63em,106px);overflow:visible;pointer-events:none;filter:drop-shadow(0 1px 1px #0009);visibility:hidden}
+#silk{position:absolute;left:0;top:0;width:1px;height:1px;transform-origin:top center;pointer-events:none;background:#d5dae3;opacity:0}
+@media(prefers-reduced-motion:reduce){#silk,#crawler{display:none}}
 </style></head>
 <body>
 <canvas aria-hidden="true"></canvas>
@@ -45,7 +49,22 @@ main{padding-bottom:9svh}
 <nav><a href="https://github.com/hasheermanegar">GitHub <svg viewBox="0 0 20 20"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
 <a href="https://www.linkedin.com/in/mohammad-hasheer-manegar-a9b080271/">LinkedIn <svg viewBox="0 0 20 20"><path d="M4 16 16 4M4 4h12v12"/></svg></a></nav></header>
 <main><p>Artificial Intelligence &amp; Machine Learning</p>
-<h1>Hasheer Manegar<span>.</span></h1>
+<h1>Hasheer Manegar<span>.</span><i id="silk" aria-hidden="true"></i><svg id="crawler" aria-hidden="true" viewBox="-50 -50 100 100">
+<defs>
+<radialGradient id="shell" cx=".36" cy=".26" r=".78"><stop stop-color="#ff8062"/><stop offset=".32" stop-color="#ff2437"/><stop offset=".72" stop-color="#c90021"/><stop offset="1" stop-color="#500010"/></radialGradient>
+<linearGradient id="limb"><stop stop-color="#a7001c"/><stop offset=".48" stop-color="#ff2334"/><stop offset="1" stop-color="#ff4a42"/></linearGradient>
+</defs>
+<g id="legs" stroke-linecap="round" stroke-linejoin="round"/>
+<g stroke="#600016" stroke-width=".9" fill="url(#shell)">
+<path d="M-1 0C-2-9-22-16-24 0C-22 16-2 9-1 0Z"/>
+<path d="M-6 0Q-11-5-19-5L-14-2-21 0-14 2-19 5Q-11 5-6 0" fill="#480016" stroke="none"/>
+<path d="M-5 0C-5-10 7-10 13-6Q18 0 13 6C7 10-5 10-5 0Z"/>
+<path d="M1-5Q5 0 1 5L11 3 13 0 11-3Z" fill="#710010"/>
+<path d="M11-6Q20-12 21-4L17-7 13-3M11 6Q20 12 21 4L17 7 13 3"/>
+</g>
+<path d="M12-3L16-2 17 0 16 2 12 3Z" fill="#180008"/>
+<circle cx="14" cy="-1.6" r="1" fill="#ffe2a4"/><circle cx="14" cy="1.6" r="1" fill="#ffe2a4"/>
+</svg></h1>
 <div class="buttons"><a class="enter" href="portfolio.html">Enter portfolio <svg viewBox="0 0 20 20"><path d="M1 10h17m-7-7 7 7-7 7"/></svg></a><a href="portfolio.html#projects">View projects <svg viewBox="0 0 20 20"><path d="M4 16 16 4M4 4h12v12"/></svg></a></div></main>
 <footer><span>Portfolio / 2026</span><a href="portfolio.html#contact">Get in touch <svg viewBox="0 0 20 20"><path d="M4 16 16 4M4 4h12v12"/></svg></a></footer>
-<script src="wave.js"></script></body></html>
+<script src="wave.js"></script><script src="crawler.js?v=silk33b"></script></body></html>
