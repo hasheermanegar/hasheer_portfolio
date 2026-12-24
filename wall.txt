@@ -1,0 +1,75 @@
+import torch
+from torch import nn
+
+class SignalFusion(nn.Module):
+    def __init__(self, channels, features, classes):
+        super().__init__()
+        self.conv = nn.Sequential(
+            nn.Conv1d(channels, 32, 7, padding=3),
+            nn.ReLU(), nn.AdaptiveAvgPool1d(1)
+        )
+        self.mlp = nn.Sequential(
+            nn.Linear(features, 16), nn.ReLU()
+        )
+        self.head = nn.Linear(48, classes)
+
+    def forward(self, samples, features):
+        signal = self.conv(samples).flatten(1)
+        context = self.mlp(features)
+        return self.head(torch.cat([signal, context], 1))
+
+from collections import deque
+from statistics import mean
+
+def score_stream(events, encoder, classifier):
+    window = deque(maxlen=32)
+    for event in events:
+        vector = encoder(event.message)
+        window.append(vector)
+        if len(window) < window.maxlen:
+            continue
+        score = classifier(list(window))
+        yield dict(
+            service=event.service,
+            timestamp=event.time,
+            score=float(score),
+        )
+
+def anomaly_rate(history, threshold):
+    return mean(x["score"] > threshold for x in history)
+
+import numpy as np
+
+def align_pulses(r_peaks, pulses, sample_rate):
+    # pair each R peak with the next pulse
+    output = []
+    for start, end in zip(r_peaks, r_peaks[1:]):
+        i = np.searchsorted(pulses, start)
+        if i >= len(pulses) or pulses[i] >= end:
+            output.append(None)
+            continue
+        lag = pulses[i] - start
+        output.append(lag / sample_rate)
+    return output
+
+def normalize(signal):
+    centered = signal - np.mean(signal)
+    return centered / max(signal.std(), 1e-8)
+
+from flask import Flask, Response
+from queue import Queue
+import json
+
+app = Flask(__name__)
+events = Queue()
+
+def updates():
+    while True:
+        event = events.get()
+        payload = json.dumps(event)
+        yield f"data: {payload}\n\n"
+
+@app.get("/events")
+def stream():
+    return Response(updates(),
+                    mimetype="text/event-stream")
