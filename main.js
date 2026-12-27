@@ -1,4 +1,3 @@
-import {web} from "./silk-web.js?v=blue29"
 
 import {plots} from "./plots.js?v=thread"
 import {portrait} from './portrait.js?v=fold28'
@@ -30,7 +29,6 @@ const main=$('main'),contact=$('#contact')
 const items=[...main.querySelectorAll('section h2,.story,.ability,.line')]
 const clamp=v=>Math.min(1,Math.max(0,v)),ease=x=>x*x*(3-2*x)
 let frame=0
-web(paused)
 function layout(){queue()}
 function paint(){
  frame=0
