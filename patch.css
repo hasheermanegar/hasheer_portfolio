@@ -78,3 +78,5 @@ nav{gap:13px;overflow:auto;scrollbar-width:none;white-space:nowrap;font-size:13p
 @media(min-width:741px){.hero .intro{padding-top:26px}}
 @media(max-width:940px){.hero .eyebrow{font-size:11px;gap:9px}.hero .eyebrow:before{width:23px}}
 @media(max-width:740px){.hero.wrap{padding-top:52px}.thread-stage canvas{bottom:-31px;height:135px}}
+
+.link-arrow{display:inline-block;vertical-align:-.14em;margin-inline-start:.32em;flex:none;pointer-events:none}

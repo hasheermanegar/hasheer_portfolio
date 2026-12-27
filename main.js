@@ -9,7 +9,7 @@ function route(){
  stop?.();stop=null
  const p=projects.find(x=>'#'+x.repo===location.hash)
  if(!p){if(dialog.open)dialog.close();return}
- $('article').innerHTML='<div class="tag">'+p.tag+'</div><h3 id="project-title">'+p.name+'</h3><p>'+p.method+'</p><p>'+p.test+'</p><div class="tag">'+p.tech+'</div><a href="site/#'+p.repo+'">View in editor ↗</a>'
+ $('article').innerHTML='<div class="tag">'+p.tag+'</div><h3 id="project-title">'+p.name+'</h3><p>'+p.method+'</p><p>'+p.test+'</p><div class="tag">'+p.tech+'</div><a href="site/#'+p.repo+'">View in editor<svg class="link-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg></a>'
  dialog.setAttribute('aria-labelledby','project-title')
  if(!dialog.open)dialog.showModal()
  const slot=document.createElement('div')

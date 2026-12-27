@@ -375,3 +375,5 @@ html.is-leaving body,html.is-leaving .stage{background:#000}
 .lab output{align-self:start;color:#ddd}
 @container (height < 260px){.lab .details,.lab output{display:none}.lab .choices button{padding:3px 0}}
 @container (width < 330px){.lab .tech{display:none}.lab .choices button{font-size:11px}}
+
+.link-arrow{display:inline-block;vertical-align:-.14em;margin-inline-start:.32em;flex:none;pointer-events:none}
