@@ -1,11 +1,10 @@
-import {spiderSVG} from './spider.js?v=blue29'
 export function web(still){silverEdge(document.querySelector("main"),still)}
 function silverEdge(main,still){
  const rail=document.createElement('div')
  rail.className='silver-edge'
  rail.setAttribute('aria-hidden','true')
  rail.innerHTML=`<svg class="filament" width="100%" height="100%" fill="none"></svg>
- <div class="pendulum"></div>`
+ <div class="pendulum" style="visibility:hidden"></div>`
  main.append(rail)
  const silk=rail.firstElementChild,drop=rail.lastElementChild
  const start=document.getElementById('about'),end=document.getElementById('contact')
@@ -49,8 +48,7 @@ function silverEdge(main,still){
  new ResizeObserver(layout).observe(main)
  addEventListener('resize',layout)
  layout()
- drop.innerHTML=spiderSVG
- const crawler=drop.firstElementChild
+ // The invisible anchor keeps the thread and web casts aligned during scrolling.
  const shot=document.createElementNS('http://www.w3.org/2000/svg','svg')
  shot.setAttribute('width','100%')
  shot.setAttribute('height','100%')
@@ -102,10 +100,7 @@ function silverEdge(main,still){
   shot.style.opacity=Math.min(1,(1-q)*3.5)
   if(q<1)flight=requestAnimationFrame(fire)
  }
- const legs=crawler.getAnimations({subtree:true})
- for(const leg of legs)leg.pause()
  let previous=scrollY
- let distance=0
  let raf=0
  function crawl(){
   raf=0
@@ -128,12 +123,7 @@ function silverEdge(main,still){
    const ahead=dir>0?Math.min(bounds.height,origin+28):origin+22
    silk.style.clipPath='inset(0 0 '+Math.max(0,bounds.height-ahead)+'px 0)'
   }
-  if(!still){
-   distance+=Math.abs(delta)
-   for(const leg of legs)leg.currentTime=(distance*8)%10000
-   if(Math.abs(delta)>.2||progress===1)
-    crawler.style.rotate=delta<0&&progress<1?'180deg':'0deg'
-  }
+
  }
  function schedule(){if(!raf)raf=requestAnimationFrame(crawl)}
  addEventListener('scroll',schedule,{passive:true})
