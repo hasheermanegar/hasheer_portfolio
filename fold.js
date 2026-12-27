@@ -117,15 +117,6 @@ function draw(){
  az=.10*Math.sin(t*1.7)+yaw*.16
  scale=r/94
  g.clearRect(0,0,width,height)
- const shade=g.createLinearGradient(0,0,0,base)
- shade.addColorStop(0,'#ffffff00');shade.addColorStop(1,'#ffffff95')
- g.strokeStyle=shade;g.lineWidth=.9
- g.beginPath();g.moveTo(width-r*1.28,0);g.quadraticCurveTo(ox-offset*.85,oy*.65,ox,oy);g.stroke()
- const line=g.createLinearGradient(0,0,width,0)
- line.addColorStop(0,'#ffffff0a');line.addColorStop(.64,'#9baaca8c');line.addColorStop(1,'#ffffff18')
- g.strokeStyle=line
- const sag=Math.max(0,settle-1)*42+float
- g.beginPath();g.moveTo(0,base);g.quadraticCurveTo(ox*.6,base+5+sag,ox,base+sag);g.lineTo(width,base);g.stroke()
  const shine=g.createRadialGradient(ox,oy,0,ox,oy,r*1.2)
  shine.addColorStop(0,'#ee001934');shine.addColorStop(1,'#e9081600')
  g.fillStyle=shine;g.fillRect(0,0,width,height)
