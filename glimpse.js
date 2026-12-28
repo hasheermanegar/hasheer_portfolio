@@ -1,4 +1,4 @@
-import {lab} from './lab.js?v=veil23'
+import {lab} from './lab.js?v=classic25'
 let displayProject
 function exhibit(){
  if(displayProject||leaving)return

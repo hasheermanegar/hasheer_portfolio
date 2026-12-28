@@ -1,0 +1,74 @@
+.opening12{text-align:center;overflow:clip;position:relative;padding-bottom:clamp(50px,6vw,108px);border-bottom:1px solid #262626}
+.scene12{position:relative;height:clamp(415px,63svh,740px);margin-top:1.5vh}
+.scene12 canvas{width:auto;height:100%;position:absolute;left:50%;transform:translateX(-50%);max-width:none;mask-image:linear-gradient(90deg,transparent,black 10% 90%,transparent)}
+.coordinates,.degree{position:absolute;left:6%;top:46%;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#ccc}
+.coordinates:before{content:'';display:inline-block;width:7px;height:7px;border-radius:100%;background:#f32740;margin-right:10px}
+.degree{left:auto;right:6%}
+.opening12-title{margin-top:clamp(-215px,-18svh,-120px);position:relative}
+.opening12 h1{font:650 clamp(54px,min(10.5vw,16svh),170px)/1 Archivo;transform:none;text-transform:none;letter-spacing:-.08em;margin:0 0 24px;text-shadow:0 5px 25px #0006}
+.opening12 h1 em,#resume em{font:italic 400 1.04em/.95 Instrument;letter-spacing:-.045em;transform:none;color:#fff}
+.opening12 h1 span{color:var(--accent)}
+.opening12 p{max-width:54ch;color:#cacaca;margin:auto;font-size:clamp(16px,1.4vw,22px);text-wrap:balance;line-height:1.5;width:90%}
+.opening12 .actions{justify-content:center;margin-top:22px}
+.opening12 .actions .primary{display:flex;align-items:center;gap:7px}
+.journey-map{position:relative;background:radial-gradient(ellipse at 45% 55%,#1c1114,#0d0d0e);aspect-ratio:10/7;container-type:inline-size}
+.journey-map svg{width:100%;display:block}
+.rail,.train{fill:none;stroke:#5b5356;stroke-width:3}
+.train{stroke:#ff2943;stroke-dasharray:38 690;animation:rail 5s linear infinite}
+@keyframes rail{to{stroke-dashoffset:-728}}
+.journey-map button{position:absolute;transform:translate(-7px,-50%);text-align:left;background:none;border:0;color:#d4d4d4;font:600 clamp(13px,4cqw,22px)/1 Archivo;padding:0 0 0 5.6cqw;cursor:pointer}
+.journey-map button:before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:10px;height:10px;border:2px solid #ccc;background:#141416;border-radius:50%}
+.journey-map button[aria-pressed=true]:before{background:#ff1735;border-color:white;box-shadow:0 0 0 6px #ef0b273a,0 0 22px red}
+.journey-map button[aria-pressed=true]{color:#fff}
+.journey-map small{display:block;font:clamp(10px,2.8cqw,15px) Archivo;color:#bbb;letter-spacing:0;text-transform:none;margin-top:4px}
+#projects .stories{margin-top:30px}
+#projects .story{animation:none;display:grid;grid-template-columns:47% 48%;overflow:visible;position:relative;padding:clamp(56px,7vw,110px) 0;border-top:1px solid #292929;transition:none}
+#projects .story:nth-child(even) .case{order:1}
+#projects .story h3{font-size:clamp(30px,4.6vw,74px);letter-spacing:-.07em;line-height:1.03;margin:16px 0 24px}
+#projects .story p{font-size:clamp(16px,1.4vw,21px);line-height:1.55;max-width:43ch}
+#projects .story:hover h3{color:#ff4354}
+#projects .story b{margin-top:10px}
+#projects .result strong{font-size:clamp(36px,4.6vw,74px)}
+#projects .evidence{transition:transform .7s ease}
+#projects .story:hover .evidence{transform:scale(1.06)}
+#gallery{overflow:clip;max-width:none;background:radial-gradient(ellipse at 50% 48%,#311014,transparent 58%);padding:6vw 0}
+#gallery h2{text-align:center}
+.reel{position:relative;overflow:clip}
+.tunnel{width:min(35vw,465px);aspect-ratio:1.42;position:relative;perspective:min(112vw,1480px);container-type:inline-size;margin:clamp(80px,6vw,90px) auto clamp(66px,5vw,86px);touch-action:pan-y;transform:translateX(var(--drag,0));transition:transform .35s;user-select:none}
+.tunnel button{position:absolute;inset:0;border:none;background:transparent;cursor:grab;padding:0;transform:translate3d(var(--x),var(--y),var(--z)) rotateY(var(--ry)) rotateZ(var(--rz));transition:transform 1.25s cubic-bezier(.23,.75,.12,1),opacity 1s;display:grid;place-items:center;width:100%;height:100%}
+.tunnel img{position:absolute;pointer-events:none;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 10px 34px #0009;animation:drift12 6s ease-in-out infinite alternate}
+.tunnel button:nth-child(even) img{animation-delay:-4s}
+.tunnel button[aria-current=false] img{filter:saturate(.62)}
+.tunnel button[aria-current=true]{cursor:pointer}
+@keyframes drift12{from{transform:translateY(-3%) rotateX(4deg)}to{transform:translateY(3%) rotateX(-4deg)}}
+#gallery .legend{width:min(94%,710px);margin:0 auto;min-height:146px}
+#gallery .legend strong{font:400 clamp(28px,3.2vw,49px) Instrument;letter-spacing:-.02em}
+#gallery .legend p{font:16px/1.48 Archivo;letter-spacing:0}
+.cv-link{display:flex;align-items:center;justify-content:space-between;padding:5vw 0;border-block:1px solid #373737}
+.cv-link small{font:12px var(--mono);letter-spacing:.1em;color:#b8b8b8}
+#resume .cv-link h2{font:600 clamp(48px,9.6vw,150px)/1 Archivo;letter-spacing:-.075em;color:white;margin:22px 0 0}
+.cv-link svg{width:10%;stroke:#ff1735;stroke-width:5;fill:none;transition:transform .45s}
+.cv-link:hover svg{transform:translate(10%,-10%)}
+#resume a:hover em{color:#ff3048}
+@media(max-width:1000px){.degree,.coordinates{top:5%}.degree{display:none}.coordinates{left:50%;transform:translateX(-50%);white-space:nowrap;top:0}.scene12{margin-top:27px}.scene12 canvas{top:14px}}
+@media(max-width:740px){
+.scene12{height:clamp(330px,91vw,455px)}
+.opening12-title{margin-top:clamp(-114px,-21vw,-70px)}
+.opening12 h1{font-size:12.4vw;margin-bottom:20px}
+.opening12 .actions{gap:20px}
+#projects .story{display:flex;flex-direction:column-reverse;padding:38px 0 46px;gap:28px}
+#projects .story:nth-child(even) .case{order:0}
+#projects .story h3{font-size:9vw;margin:9px 0 12px}
+#gallery{padding:55px 0}
+.tunnel{width:60vw;perspective:180vw;margin:65px auto 43px}
+#gallery .legend p{font-size:14px}
+#gallery .legend{min-height:176px}
+.cv-link{padding:36px 0}.cv-link small{font-size:10px;letter-spacing:.01em}
+#resume .cv-link h2{font-size:12vw}
+}
+@media(prefers-reduced-motion:reduce){.train,.tunnel img,.tunnel button{animation:none;transition:none}}
+.opening12 h1{white-space:nowrap}
+.opening12{background:#080808}
+.scene12 canvas{mask-image:linear-gradient(0deg,transparent,#000 9% 87%,transparent),linear-gradient(90deg,transparent,black 10% 90%,transparent);mask-composite:intersect}
+.tunnel button{transition-property:transform,opacity,filter}
+@media(max-width:740px){.opening12 h1{font-size:12vw}.opening12{padding-bottom:40px}.opening12-title{margin-top:-15vw}.tunnel{width:56vw}}

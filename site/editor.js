@@ -2,8 +2,8 @@ import { showSignal } from "./signal.js";
 import { createArchive } from "./archive.js";
 import { createWatch } from "./watch.js";
 import { createBar } from "./bar.js";
-import { createWheel } from "./wheel.js?v=veil23";
-import { createTerminal } from "./terminal.js";
+import { createWheel } from "./wheel.js?v=classic25";
+import { createTerminal } from "./terminal.js?v=classic25";
 import { createBlueprint } from "./blueprint.js";
 import { createTips } from "./tip.js";
 import { createLightbox } from "./lightbox.js";
@@ -21,8 +21,16 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const narrow = matchMedia("(max-width: 700px)");
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+const photo=document.createElement('canvas')
+photo.width=photo.height=500
+const ctx=photo.getContext('2d'), pixels=ctx.createImageData(500,500)
+const bytes=new Uint8Array(await (await fetch('../portrait.bin')).arrayBuffer())
+bytes.forEach((v,i)=>pixels.data.set([v,v,v,255],i*4))
+ctx.putImageData(pixels,0,0)
+const portraitURL=photo.toDataURL()
 const editor = $(".editor");
 const wheelHost = $(".wheel");
+wheelHost.style.setProperty("--photo", "url("+portraitURL+")");
 const buffer = $(".buffer");
 const winbar = $(".winbar");
 const tabline = $(".tabline");
@@ -36,7 +44,7 @@ const load = (url) =>
     if (!response.ok) throw new Error(`${url}: ${response.status}`);
     return response.json();
   });
-const [content, themeData, snapshot, stack, months] = await Promise.all([load("content.json?v=silverline"), load("../themes.json?v=redline"), load("../github-snapshot.json"), load("stack.json").catch(() => null), load("months.json").catch(() => null)]);
+const [content, themeData, snapshot, stack, months] = await Promise.all([load("content.json?v=atlas9"), load("../themes.json?v=redline"), load("../github-snapshot.json"), load("stack.json").catch(() => null), load("months.json").catch(() => null)]);
 const themes = themeData.themes;
 const palettes = new Map(content.palettes.map((theme) => [key(theme.name), theme]));
 const days = snapshot.contributions.days;
@@ -294,7 +302,7 @@ function aboutSpec() {
         from: snapshot.contributions.from,
         to: snapshot.contributions.to,
         owner: about.name,
-        family: false, portrait: "portrait.png",
+        family: false, portrait: portraitURL,
       }),
     blocks: [
       {

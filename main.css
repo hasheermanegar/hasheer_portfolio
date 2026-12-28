@@ -149,28 +149,4 @@ figure canvas{width:100%;height:100%;display:block}
 }
 @media(min-width:1800px){.portrait{min-height:810px}}
 @media(max-width:740px){.hero{min-height:calc(100svh - var(--bar));padding:30px 0 32px;gap:10px}.hero h1{font-size:18vw}.portrait{width:min(110%,480px)}}
-.web-shot{position:absolute;pointer-events:none;width:clamp(124px,26vw,410px);height:auto;right:0;transform:translateY(-50%);z-index:1}
-.web-shot.left{left:0;right:auto;transform:translateY(-50%) scaleX(-1)}
-@media(prefers-reduced-motion:reduce){.web-shot{display:none}}
-.silver-edge{position:absolute;z-index:2;pointer-events:none}
-.filament{display:block}
-.pendulum{position:absolute;bottom:0;left:50%;width:0;height:118px;transform-origin:50% 0;animation:swaySilk 4s ease-in-out infinite alternate}
-.pendulum:before{content:'';position:absolute;top:0;height:calc(100% - 17px);border-left:1px solid #fff}
-.pendulum svg{width:clamp(19px,3vw,42px);position:absolute;bottom:0;left:0;transform:translateX(-50%);filter:drop-shadow(0 1px 1px #0005)}
-@keyframes swaySilk{from{rotate:-3deg}to{rotate:3deg}}
-@media(max-width:740px){.pendulum{height:72px;animation:none}.pendulum:before{height:calc(100% - 9px)}}
-@media(prefers-reduced-motion:reduce){.pendulum{animation:none}}
-
-/* A single moving band with a dark, angled underlay. */
-.specialties{--size:clamp(42px,4vw,66px);position:relative;display:grid;align-items:center;overflow:clip;height:calc(var(--size) + 5vw + 12px);margin-top:-2svh;isolation:isolate}
-.specialties:before,.tape{position:absolute;width:104%;left:-2%;height:var(--size)}
-.specialties:before{content:'';transform:rotate(2.5deg);background:repeating-linear-gradient(-55deg,#171717 0 9px,#272727 9px 10px);border-block:1px solid #393939}
-.tape{transform:rotate(-1.9deg);background:linear-gradient(110deg,#093a92,#155bc9 52%,#073584);display:flex;align-items:center;box-shadow:0 4px 13px #0009}
-.track,.track>div,.track span{display:flex;align-items:center;flex:none;white-space:nowrap}
-.track{animation:roll 32s linear infinite}
-.track span{font-size:clamp(15px,1.5vw,25px);font-weight:710;letter-spacing:-.025em;color:white}
-.track span:after{content:'';width:1.12em;height:1.12em;margin:0 clamp(20px,2.65vw,52px);background:#0b0909;clip-path:polygon(45% 0,55% 0,55% 38%,90% 18%,96% 28%,62% 50%,96% 72%,90% 82%,55% 62%,55% 100%,45% 100%,45% 62%,10% 82%,4% 72%,38% 50%,4% 28%,10% 18%,45% 38%)}
-@keyframes roll{to{transform:translateX(-25%)}}
-@media(prefers-reduced-motion:reduce){.track{animation:none}}
-@media(max-width:740px){.specialties{margin-top:0}}
 #projects{padding-top:38px}

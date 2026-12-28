@@ -1,4 +1,4 @@
-import {model} from '../models.js'
+import {model} from '../terminal-motion24.js?v=classic25'
 import { attachXray } from "./xray.js";
 import { zoomButton } from "./lightbox.js";
 

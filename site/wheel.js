@@ -1,4 +1,4 @@
-import {ids,model as drawMiniature} from "../models.js?v=veil23"
+import {ids,model as drawMiniature} from "../terminal-motion24.js?v=classic25"
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const WHEEL = { radius: 520, step: 0.178, reach: 0.82, box: [150, 94], small: 0.81, tilt: 0.22, rim: 96, pad: 150, drag: 64, response: 0.34 };
 const INK = { seed: 4014, peaks: 0.62, reach: 48, single: 26, form: 2800, tail: 1.12, sway: 1400, swing: 0.3, reachOut: 1.6, cycles: 2.5 };
@@ -381,7 +381,7 @@ export function createWheel(host, { items, days, palettes = [], stack = null, wo
     if(ids.includes(id)){
       drawMiniature(graphic,id,false,document.createElement('span'))
     }else if(id==='about'){
-      graphic.style.background='url(portrait.png) center 25% / 67px auto no-repeat'
+      graphic.style.background='var(--photo) center 25% / 67px auto no-repeat'
     }else if(id==='themes'){
       for(const hue of ['#d92134','#f58b48','#eee6ce','#9adfcf','#87a1fc','#bc85f0']){
         const bar=make('i','sample');bar.style.background=hue;graphic.append(bar)
@@ -561,7 +561,7 @@ export function createWheel(host, { items, days, palettes = [], stack = null, wo
     H = rect.height;
     apex = clamp(W * 0.43, 80, 130);
     cx = apex + WHEEL.radius;
-    cy = H / 2;
+    cy = (H - 24) / 2;
     foot = { x: parseFloat(getComputedStyle(hint).left) || 0, y: hint.offsetTop - 9 };
     if (grew) rebuild();
     drawInk();
@@ -573,22 +573,26 @@ export function createWheel(host, { items, days, palettes = [], stack = null, wo
   function place() {
     if (!W) return;
     const [bw, bh] = WHEEL.box;
+    const count=H>=660?7:H>=460?5:3;
+    const pitch=Math.min(119,(H-40)/count);
+    const scale=Math.min(1.08,pitch/109,(W-24)/(bw*1.08));
     const sel = index();
     for (let k = 0; k < n; k++) {
       const off = offOf(k, pos);
       const a = Math.PI - off * WHEEL.step;
       const far = Math.abs(off * WHEEL.step);
       const { button } = nodes[k];
-      if (far > WHEEL.reach) {
+      if (Math.abs(off) > count/2) {
         button.style.visibility = "hidden";
         continue;
       }
-      const x = Math.min(W - 72,cx + Math.cos(a) * WHEEL.radius);
-      const y = cy + Math.sin(a) * WHEEL.radius;
+      const x = clamp(apex + Math.pow(off,2)*6, bw*scale*.55+4,W-bw*scale*.55-4);
+      const y = cy + off*pitch;
       const near = clamp(1 - Math.abs(off), 0, 1);
-      const s = WHEEL.small + (1 - WHEEL.small) * near;
+      const s = scale*(.93+.13*near);
+      button.style.opacity=clamp(count/2-Math.abs(off),0,.5)*2;
       button.style.visibility = "visible";
-      button.style.transform = `translate(${Math.round(x - bw / 2)}px, ${Math.round(y - bh / 2)}px) rotate(${((a - Math.PI) * WHEEL.tilt).toFixed(4)}rad) scale(${s.toFixed(4)})`;
+      button.style.transform = `translate(${Math.round(x - bw / 2)}px, ${Math.round(y - bh / 2)}px) rotate(${((a - Math.PI) * .12).toFixed(4)}rad) scale(${s.toFixed(4)})`;
       button.style.setProperty("--shade", (k === sel ? 0 : 1 - (0.32 + 0.42 * (1 - far / WHEEL.reach) + 0.26 * near)).toFixed(3));
       button.style.zIndex = String(100 - Math.round(Math.abs(off) * 8));
       nodes[k].x = x;

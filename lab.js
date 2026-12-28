@@ -1,4 +1,4 @@
-import {ids,titles,model} from './models.js?v=veil23'
+import {ids,titles,model} from './terminal-motion24.js?v=classic25'
 export function lab(root,keyboard){
  const stage=root.querySelector('.drawing'),link=root.querySelector('.open'),output=root.querySelector('output')
  const pane=document.querySelector('.typed-code'),echo=document.querySelector('.echo')
@@ -13,7 +13,7 @@ export function lab(root,keyboard){
   n=index%4
   const file=keyboard.select(ids[n])
   controls.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))
-  link.href='site/#'+ids[n]
+  link.href='site/?v=classic25#'+ids[n]
   link.textContent=titles[n]
   link.insertAdjacentHTML('beforeend','<svg class="link-arrow" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg>')
   root.dataset.project=ids[n];root.querySelector(".tech").textContent=["DroneRF · CNN + MLP","LogBERT · LSTM","RISC-V · FPGA","ESP32 · MFRC522"][n];mesh=model(stage,ids[n],!still,root.querySelector(".phase"))

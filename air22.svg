@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 550">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" stroke="#3c404a" fill="none" opacity=".44"/></pattern>
+<linearGradient id="skin"><stop stop-color="#30353c"/><stop offset=".16" stop-color="#a8afb5"/><stop offset=".25" stop-color="#5e676e"/><stop offset=".5" stop-color="#292e34"/><stop offset=".83" stop-color="#424850"/><stop offset="1" stop-color="#131518"/></linearGradient>
+<linearGradient id="sweep"><stop stop-color="#f21d41" stop-opacity="0"/><stop offset="1" stop-color="#ff1535" stop-opacity=".32"/></linearGradient>
+<pattern id="vents" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M0 0H8" stroke="#868d92" stroke-width="3"/></pattern>
+<g id="arm" stroke="#d1d6da" stroke-width="1.3" fill="#15181b">
+<path d="M18 100L47 62L168 8L182 -10L199 -10L214 0L225 16L203 30L170 29L51 111Z" fill="url(#skin)"/>
+<path d="M41 86L184 11M51 94L194 15" stroke="#131619" stroke-width="6"/>
+<path d="M62 76L175 15M65 88L175 26M43 81L56 101"/>
+<path d="M115 46l8 12M122 42l8 12" stroke="#ff123a" stroke-width="4"/>
+<circle cx="205" cy="6" r="26"/><circle cx="205" cy="6" r="21" stroke-dasharray="3 3" stroke-width="5"/>
+<path d="M227 -5q7 11 0 23" stroke="#ff1744" stroke-width="6"/>
+</g>
+<g id="blade"><path d="M0 0C12 -14 45 -15 91 -7L108 -1L105 3Q55 0 7 6Z" fill="#808b93" fill-opacity=".42" stroke="#bbc3c9" stroke-width="1.2"/><path d="M91 -6V2M97 -4V2" stroke="#fc324c" stroke-width="4"/></g>
+<g id="rotor">
+<circle r="111" stroke="#737b81" fill="#8f98a0" fill-opacity=".04"/>
+<circle r="104" stroke="#a6b4bf" stroke-width="5" stroke-dasharray="1 9" opacity=".5" fill="none"/>
+<circle r="91" stroke="#797f86" stroke-dasharray="35 18 11 50" fill="none"/>
+<g class="spin"><use xlink:href="#blade"/><use xlink:href="#blade" transform="rotate(180)"/></g>
+<circle r="12" fill="url(#skin)" stroke="#f2f4f5"/><circle r="6" fill="#121416" stroke="#c4c7ca"/>
+</g>
+<g id="half" stroke="#c9cdd0" stroke-width="1.4">
+<path d="M0 -137H25L43 -127L56 -83L71 -52L69 -4L53 80L27 135H0" fill="url(#skin)"/>
+<path d="M0 -116H23L37 -102L46 -53L36 75L23 102H0" fill="#15181b"/>
+<path d="M0 -88H22L33 -64L27 47L19 76H0" fill="#30363d"/>
+<path d="M46 -76l12 28 -3 36 -11 48M41 61l-16 52H0" fill="none"/>
+<path d="M31 -111L39 -81M42 46L36 66" stroke="#ff1535" stroke-width="6"/>
+<path d="M0 -38H23V32H0" fill="url(#vents)" stroke="none"/>
+<circle cx="44" cy="-102" r="3"/><circle cx="31" cy="103" r="3"/>
+</g>
+</defs>
+<style>.spin{animation:turn 1.6s linear infinite}.sweep{animation:pass 5s ease-in-out infinite}.air{animation:bank 7s ease-in-out infinite alternate}@keyframes turn{to{transform:rotate(360deg)}}@keyframes pass{0%{transform:translateX(60px);opacity:0}12%,84%{opacity:1}100%{transform:translateX(855px);opacity:0}}@keyframes bank{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}@media(prefers-reduced-motion:reduce){.spin,.sweep,.air{animation:none}}</style>
+<rect x="40" y="35" width="820" height="480" fill="url(#grid)"/>
+<path d="M35 275H865M450 22V528" stroke="#676d74" stroke-dasharray="9 7"/>
+<path d="M32 70V35H67M833 35H868V70M32 480V515H67M833 515H868V480" fill="none" stroke="#ff203d" stroke-width="3"/>
+<g transform="translate(450 275)"><g class="air">
+<use xlink:href="#arm" transform="translate(0 -116)"/><use xlink:href="#arm" transform="scale(-1 1) translate(0 -116)"/>
+<use xlink:href="#arm" transform="scale(1 -1) translate(0 -116)"/><use xlink:href="#arm" transform="scale(-1 -1) translate(0 -116)"/>
+<use xlink:href="#half"/><use xlink:href="#half" transform="scale(-1 1)"/>
+<path d="M-20 -139V-157H20V-139M-12 -157V-166H12V-157" fill="#34373d" stroke="#d2d6dc" stroke-width="2"/>
+<path d="M-15 -57L0 -72L15 -57M-12 55H12" fill="none" stroke="#ff173c" stroke-width="5"/>
+<use xlink:href="#rotor" x="-205" y="-110"/><use xlink:href="#rotor" x="205" y="110"/>
+<use xlink:href="#rotor" transform="translate(205 -110) scale(-1 1)"/><use xlink:href="#rotor" transform="translate(-205 110) scale(-1 1)"/>
+</g></g>
+<g class="sweep"><rect x="-135" y="33" width="135" height="484" fill="url(#sweep)"/><path d="M0 33V517" stroke="#fa2243" stroke-width="2.6"/></g>
+</svg>
