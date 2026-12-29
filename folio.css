@@ -16,20 +16,20 @@
 .photo-track button:not([aria-current=true]){filter:saturate(.58)}
 .photo-track button:hover{filter:none}
 .legend{display:grid;grid-template-columns:44px 1fr 44px;width:min(92%,680px);margin:auto;align-items:center;min-height:110px}
-.legend small{white-space:pre;font-size:10px;color:#ff5969}
+.legend small{white-space:pre;font-size:10px;color:#eaeaea}
 .legend strong{display:block;font-size:clamp(20px,1.8vw,27px);letter-spacing:-.04em;margin:6px 0}
 .legend p{font-size:14px}
 .legend button,.views button,.work-nav button,.cartography button{cursor:pointer;background:none;color:white;padding:0;border:none;font:inherit}
 .legend button{border:1px solid #484848;border-radius:100%;display:grid;place-items:center;height:44px}
 .legend button:hover,.views button[aria-pressed=true]{background:#fff;color:#090909}
 #events{max-width:none}
-.views{display:flex;border:1px solid #383839;padding:3px;border-radius:30px}
+.views{display:flex;border:1px solid #383838;padding:3px;border-radius:30px}
 .views button{border-radius:25px;font-size:13px;padding:9px 16px}
-.cartography>div{position:relative;background:#101113;overflow:hidden}
+.cartography>div{position:relative;background:#111111;overflow:hidden}
 .cartography img{display:block;width:100%;height:auto}
-.cartography button{position:absolute;display:flex;align-items:center;gap:8px;transform:translate(-6px,-50%);font:clamp(10px,1vw,14px) var(--mono);text-shadow:0 1px 4px black;background:#0c0d10df;border-radius:15px;padding:7px 10px 7px 0}
+.cartography button{position:absolute;display:flex;align-items:center;gap:8px;transform:translate(-6px,-50%);font:clamp(10px,1vw,14px) var(--mono);text-shadow:0 1px 4px black;background:#0d0d0ddf;border-radius:15px;padding:7px 10px 7px 0}
 .cartography i{width:12px;height:12px;border-radius:50%;background:#eee;box-shadow:0 0 0 5px #fff2}
-.cartography button:not([aria-pressed=false]) i{background:#ff2036;box-shadow:0 0 0 6px #ff203633,0 0 22px red}
+.cartography button:not([aria-pressed=false]) i{background:#eaeaea;box-shadow:0 0 0 6px #eaeaea33,0 0 22px red}
 .india{left:71.55%;top:42.3%}
 .city{left:65.4%;top:65.29%}
 .city[data-city=Anantapur]{left:65.86%;top:24.83%}
@@ -37,9 +37,9 @@
 .work-nav button{padding:18px 0;text-align:left;font-size:clamp(14px,1.48vw,23px);letter-spacing:-.025em;color:#aaa;border-bottom:1px solid #393939}
 .work-nav span{font:12px var(--mono);margin-right:10px}
 .work-nav button[aria-pressed=true]{border-color:var(--accent);color:white}
-.work-nav button[aria-pressed=true] span{color:#ff4254}
+.work-nav button[aria-pressed=true] span{color:#eaeaea}
 #projects .story{border:0;grid-template-columns:40% 55%;animation:openCase .45s ease-out}
-#projects .evidence{border:none;padding:0;background:radial-gradient(ellipse at 50% 42%,#b318281c,transparent 70%)}
+#projects .evidence{border:none;padding:0;background:radial-gradient(ellipse at 50% 42%,#bebebe1c,transparent 70%)}
 #projects canvas{aspect-ratio:2}
 #projects .result{margin:0;justify-content:center;border:0;padding-top:10px}
 #projects .result strong{font:400 clamp(42px,5vw,85px)/1 Instrument}

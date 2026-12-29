@@ -1,8 +1,8 @@
 body {
   --bg: #050505;
-  --ink: #ebe6db;
-  --dim: #6d6b66;
-  --chrome: #a9a49a;
+  --ink: #e4e4e4;
+  --dim: #6a6a6a;
+  --chrome: #a2a2a2;
   --cell-w: 7.2px;
   --cell-h: 13px;
 }
@@ -360,17 +360,17 @@ html.is-leaving body,html.is-leaving .stage{background:#000}
 
 .brand svg,.enter,.theme-key,.typed-code .current span{color:var(--accent)}
 .enter{border-bottom:1px solid currentColor}
-.lab{box-sizing:border-box;padding:clamp(8px,1vw,18px);background:linear-gradient(145deg,#24090fc9,transparent 38%),#09090be8;border:1px solid #50232b;border-radius:15px;color:#fff;container-type:size}
-.lab .drawing{position:relative;flex:1;max-height:none;background:radial-gradient(ellipse,#e2081c12,transparent 72%),radial-gradient(#ffffff1b .8px,transparent 1px) 0 0/14px 14px;box-shadow:inset 0 0 0 1px #ffffff14}
-.lab .drawing:after,.lab .drawing:before{content:'';position:absolute;width:18px;height:18px;border:solid #ff3547}
+.lab{box-sizing:border-box;padding:clamp(8px,1vw,18px);background:linear-gradient(145deg,#0d0d0dc9,transparent 38%),#090909e8;border:1px solid #1e1e1e;border-radius:15px;color:#fff;container-type:size}
+.lab .drawing{position:relative;flex:1;max-height:none;background:radial-gradient(ellipse,#d9d9d912,transparent 72%),radial-gradient(#ffffff1b .8px,transparent 1px) 0 0/14px 14px;box-shadow:inset 0 0 0 1px #ffffff14}
+.lab .drawing:after,.lab .drawing:before{content:'';position:absolute;width:18px;height:18px;border:solid #eaeaea}
 .lab .drawing:before{left:0;top:0;border-width:2px 0 0 2px}
 .lab .drawing:after{bottom:0;right:0;border-width:0 2px 2px 0}
 .lab .choices{width:100%;display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
-.lab .choices button{border:1px solid #ffffff24;background:#18181b;color:#ddd;padding:8px 0;border-radius:6px}
-.lab .choices button[aria-pressed=true],.lab .choices button:hover{background:#cf0b21;color:white}
+.lab .choices button{border:1px solid #ffffff24;background:#191919;color:#ddd;padding:8px 0;border-radius:6px}
+.lab .choices button[aria-pressed=true],.lab .choices button:hover{background:#cecece;color:white}
 .lab .choices button:before,.lab .choices button:after{display:none}
 .lab .details{display:flex;width:100%;justify-content:space-between;align-items:center;color:#ddd;font-size:12px}
-.lab .phase{color:#ff6575}
+.lab .phase{color:#eaeaea}
 .lab .open{font:600 clamp(15px,4cqw,23px) system-ui;align-self:start;color:white}
 .lab output{align-self:start;color:#ddd}
 @container (height < 260px){.lab .details,.lab output{display:none}.lab .choices button{padding:3px 0}}

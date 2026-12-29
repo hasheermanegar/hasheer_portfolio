@@ -1,0 +1,16 @@
+body{min-height:100dvh}
+main{min-height:0;flex:1;display:grid;grid-template-columns:100%;place-items:center}
+main .intro{margin:0;width:100%;position:relative}
+.intro p,.intro .links{position:absolute;left:0;right:0;margin:0}
+.intro p{top:auto;bottom:calc(100% + clamp(14px,3vh,36px))}
+.intro .links{top:calc(100% + clamp(24px,4.5vh,58px))}
+.intro h1{top:0;margin:0 auto;padding:.08em 0 .15em;line-height:1;letter-spacing:-.064em;filter:drop-shadow(0 3px 10px #000)}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ .intro h1{font-size:min(17vw,10svh);line-height:.98}
+}
+@media(max-height:500px){
+ header,footer{height:54px}
+ .intro h1{font-size:min(8vw,14svh);max-width:none}
+ .intro .links{top:calc(100% + 10px)}
+ .links a{height:40px}
+}

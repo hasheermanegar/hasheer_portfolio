@@ -1,34 +1,34 @@
 @font-face{font-family:Space;src:url(assets/fonts/space/SpaceGrotesk_700Bold.ttf);font-weight:700;font-display:swap}
 .opening12 .opening12-title h1{font:700 min(10.3vw,15svh,155px)/1 Space,Archivo;letter-spacing:-.065em;margin:0 0 22px}
 .bar.wrap .logo b{font:700 clamp(16px,1.48vw,23px)/1 Space,Archivo;letter-spacing:-.06em}
-.opening12 .scene12:before{animation:none;background:radial-gradient(ellipse closest-side,#81112455,transparent);inset:-25% 0}
+.opening12 .scene12:before{animation:none;background:radial-gradient(ellipse closest-side,#31313155,transparent);inset:-25% 0}
 .halo22{position:absolute;inset:0;pointer-events:none;mask-image:linear-gradient(transparent,#000 16% 67%,transparent 99%)}
-.halo22 i{position:absolute;top:50%;left:50%;height:var(--h);aspect-ratio:1;border-radius:50%;border:1px solid #ef233e42;transform:translate(-50%,-50%) scaleX(var(--w));animation:ring22 7s ease-in-out infinite alternate;animation-delay:var(--d)}
-.halo22 i:nth-child(6n){border-color:#ff374c99}
+.halo22 i{position:absolute;top:50%;left:50%;height:var(--h);aspect-ratio:1;border-radius:50%;border:1px solid #e1e1e142;transform:translate(-50%,-50%) scaleX(var(--w));animation:ring22 7s ease-in-out infinite alternate;animation-delay:var(--d)}
+.halo22 i:nth-child(6n){border-color:#eaeaea99}
 @keyframes ring22{to{transform:translate(-50%,-50%) scaleX(calc(var(--w) * 1.13)) rotate(-8deg);opacity:.45}}
 .about22{align-self:start;min-width:0}
 #about .about22 h2{margin-bottom:0}
 header .bar{flex-wrap:nowrap}
 #nav a{position:relative;transition:color .25s}
 #nav a[aria-current],#nav a:hover{color:white}
-#nav a:after{content:"";background:#fc1536;position:absolute;bottom:0;left:0;height:2px;width:100%;transform:scaleX(0);transition:transform .25s;transform-origin:left}
+#nav a:after{content:"";background:#e8e8e8;position:absolute;bottom:0;left:0;height:2px;width:100%;transform:scaleX(0);transition:transform .25s;transform-origin:left}
 #nav a:is([aria-current],:hover,:focus-visible):after{transform:scaleX(1)}
 @media(min-width:1061px){
-#nav{padding:3px 17px;border-radius:30px;border:1px solid #323235;background:#111113;font-size:clamp(12px,1vw,15px);gap:1.35vw}
+#nav{padding:3px 17px;border-radius:30px;border:1px solid #333333;background:#111111;font-size:clamp(12px,1vw,15px);gap:1.35vw}
 #nav a{padding:10px 0}
 #nav a:after{bottom:3px}
 .bar .terminal kbd{display:none}
 }
 @media(max-width:1060px){
-header .bar.wrap .nav-toggle{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-left:12px;padding:0 16px;height:40px;min-width:98px;background:#f4f2ef;border-radius:24px;color:#0b0b0b;font:700 15px Space,Archivo;letter-spacing:-.03em}
+header .bar.wrap .nav-toggle{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin-left:12px;padding:0 16px;height:40px;min-width:98px;background:#f1f1f1;border-radius:24px;color:#0b0b0b;font:700 15px Space,Archivo;letter-spacing:-.03em}
 .nav-toggle i{display:grid;gap:4px;width:16px}
-.nav-toggle i:before,.nav-toggle i:after{content:"";width:16px;height:2px;background:#d30825;transition:transform .22s}
+.nav-toggle i:before,.nav-toggle i:after{content:"";width:16px;height:2px;background:#d0d0d0;transition:transform .22s}
 .nav-toggle[aria-expanded=true] i:before{transform:translateY(3px) rotate(45deg)}
 .nav-toggle[aria-expanded=true] i:after{transform:translateY(-3px) rotate(-45deg)}
-header #nav.shown{position:absolute;inset:100% 0 auto auto;width:min(640px,100%);border:1px solid #303033;background:#101012;border-radius:0 0 20px 20px;padding:12px 24px 24px;box-shadow:0 35px 70px #000b;max-height:calc(100dvh - var(--bar));overflow:auto;counter-reset:link;animation:drop22 .25s ease-out;gap:0 24px}
-#nav.shown a{display:flex;align-items:center;gap:12px;font:700 clamp(17px,3.6vw,27px) Space,Archivo;letter-spacing:-.045em;padding:19px 0;counter-increment:link;border:0;border-bottom:1px solid #323236;min-width:0}
-#nav.shown a:before{content:counter(link,decimal-leading-zero);font:11px Plex;color:#fb4056}
-#nav.shown a[aria-current]{color:#ff485b}
+header #nav.shown{position:absolute;inset:100% 0 auto auto;width:min(640px,100%);border:1px solid #313131;background:#101010;border-radius:0 0 20px 20px;padding:12px 24px 24px;box-shadow:0 35px 70px #000b;max-height:calc(100dvh - var(--bar));overflow:auto;counter-reset:link;animation:drop22 .25s ease-out;gap:0 24px}
+#nav.shown a{display:flex;align-items:center;gap:12px;font:700 clamp(17px,3.6vw,27px) Space,Archivo;letter-spacing:-.045em;padding:19px 0;counter-increment:link;border:0;border-bottom:1px solid #333333;min-width:0}
+#nav.shown a:before{content:counter(link,decimal-leading-zero);font:11px Plex;color:#e7e7e7}
+#nav.shown a[aria-current]{color:#eaeaea}
 @keyframes drop22{from{opacity:0;transform:translateY(-12px)}}
 }
 @media(max-width:740px){
@@ -42,13 +42,13 @@ header #nav.shown{padding:8px 5% 18px;gap:0 16px}
 }
 @media(max-width:365px){header .bar.wrap .terminal{font-size:0;gap:0}header .bar.wrap .terminal span{font-size:13px}}
 .air22{display:block;width:100%;height:auto}
-dialog.radio22{padding:clamp(20px,4vw,34px);border-color:#38383c;border-radius:14px}
+dialog.radio22{padding:clamp(20px,4vw,34px);border-color:#393939;border-radius:14px}
 .radio22 h3{font:700 clamp(26px,6vw,42px) Space;letter-spacing:-.065em}
-.radio22 article canvas{filter:none;display:block;width:100%;height:auto;background:#111115;border-radius:5px}
+.radio22 article canvas{filter:none;display:block;width:100%;height:auto;background:#121212;border-radius:5px}
 .radio22 article p{font:400 16px/1.55 Archivo;color:#ccc}
 .radio22 .steps22{display:flex;gap:6px;margin:11px 0}
-.radio22 .steps22 button{position:static;flex:1;font:550 clamp(12px,2.7vw,15px) Archivo;min-height:44px;border:1px solid #464649;border-radius:6px;color:#eee}
-.radio22 .steps22 button[aria-pressed=true]{background:#f1efec;color:#111;border-color:#f1efec}
+.radio22 .steps22 button{position:static;flex:1;font:550 clamp(12px,2.7vw,15px) Archivo;min-height:44px;border:1px solid #474747;border-radius:6px;color:#eee}
+.radio22 .steps22 button[aria-pressed=true]{background:#eeeeee;color:#111;border-color:#eeeeee}
 .radio22 .explain22{font:15px/1.45 Archivo;min-height:3em;color:#eee}
 .radio22 .tag{padding-right:12px}
 @media(prefers-reduced-motion:reduce){.halo22 i,header #nav.shown{animation:none}}

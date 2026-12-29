@@ -1,0 +1,29 @@
+html,body{background-color:#050505;--accent:#e4e6ea;--red:#e5e7eb;color:#fff}
+::selection{background:#dbe0e6;color:#050505}
+.intro h1,.opening12-title h1,.wrap h2,#gallery h2,#contact h2{
+ background:linear-gradient(180deg,#fff 12%,#e1e2e4 54%,#96999e 100%);
+ background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.intro h1 span,.opening12-title h1 span,h2 span{-webkit-text-fill-color:#a5a8ad}
+.intro p,header time,header nav a,.local{color:#c0c4ca}
+header nav a:hover,footer a:hover{color:white}
+.intro p:before,.intro p:after{background:#868a90}
+.links .enter:hover{background:#e2e5e9;color:black}
+header .bar.wrap .nav-toggle{background:#fff;color:#050505}
+header .nav-toggle i:before,header .nav-toggle i:after{background:#111}
+.opening12 .scene12:before{background:radial-gradient(ellipse closest-side,#ffffff18,transparent)}
+.halo22 i{border-color:#ffffff21}.halo22 i:nth-child(6n){border-color:#ffffff55}
+.scene12 canvas,.orbit canvas,.geo,.evidence,dialog article canvas,dialog article .air22,.wall,.tile,.machine{filter:grayscale(1)}
+.evidence,dialog article canvas{filter:grayscale(1) brightness(1.26)}
+.stories .story{background-color:#0c0c0d;border-color:#ffffff24}
+.stories .story:hover{border-color:#ffffff55}
+.stories .story small,.legend small,.profile small,.history small{color:#b7bdc5}
+.stories .story p,.profile p{color:#bfc2c7}
+#contact{background:#050505}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(forced-colors:active){h1,h2,h1 span,h2 span{-webkit-text-fill-color:currentColor!important}}
+.intro h1,.opening12 .opening12-title h1{padding-bottom:.13em;position:relative;top:.065em;filter:drop-shadow(0 3px 12px #0009)}
+.intro h1{margin-bottom:-.13em}
+.opening12 .opening12-title h1{margin-bottom:calc(22px - .13em)}
+@media(max-width:720px),(max-aspect-ratio:4/5){
+ .intro p{position:relative;top:-4svh;color:#fff;text-shadow:0 1px 4px #000}
+}

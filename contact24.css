@@ -1,7 +1,7 @@
 #contact{background:#030303;color:#fff;padding:0;border-block:1px solid #272727}
 #contact .wrap{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:min(48vw,700px);padding:42px 0}
 #contact h2{font-size:min(11vw,166px);letter-spacing:-.08em}
-#contact h2 span,#contact .actions a:hover{color:#ed1028}
+#contact h2 span,#contact .actions a:hover{color:#dfdfdf}
 #contact .actions{max-width:55%;flex-wrap:wrap}
 @media(max-width:740px){
  #contact .wrap{align-items:center;padding:48px 0 0}
